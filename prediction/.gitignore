@@ -1,0 +1,9 @@
+# Run outputs: keep outside Git (they include fitted models trained on DHS data)
+private-models/
+*.scores
+*.ubj
+*.pkl
+*.zip
+__pycache__/
+*.pyc
+.pytest_cache/

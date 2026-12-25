@@ -1,0 +1,15 @@
+# NFHS/DHS microdata and anything derived from individual records: never commit (DHS terms of use)
+*.dta
+*.DTA
+*.zip
+IA*DT/
+v3/*.pkl
+v3/*.parquet
+export_v3/
+*.csv
+!v3/step0_table.csv
+# local outputs
+Figure1_participant_flow.png
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,17 @@
+# NFHS/DHS microdata and anything derived from individual records: never commit (DHS terms of use)
+*.dta
+*.DTA
+*.zip
+*.pkl
+*.parquet
+IA*DT/
+export_v3/
+prediction_run/
+private-models/
+
+# Python and system files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
